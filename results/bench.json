@@ -1,0 +1,13 @@
+{
+ "control_period_us": 20000,
+ "rows": [
+  {"horizon": 10, "unknowns": 11, "constraints": 31, "warm": true, "median_us": 8.0, "p99_us": 62.6, "worst_us": 283.4, "median_iterations": 10, "worst_iterations": 410, "build_ms": 0.021},
+  {"horizon": 10, "unknowns": 11, "constraints": 31, "warm": false, "median_us": 21.8, "p99_us": 81.8, "worst_us": 118.2, "median_iterations": 30, "worst_iterations": 170, "build_ms": 0.014},
+  {"horizon": 20, "unknowns": 21, "constraints": 61, "warm": true, "median_us": 19.0, "p99_us": 328.5, "worst_us": 677.3, "median_iterations": 10, "worst_iterations": 390, "build_ms": 0.040},
+  {"horizon": 20, "unknowns": 21, "constraints": 61, "warm": false, "median_us": 85.5, "p99_us": 380.4, "worst_us": 1160.9, "median_iterations": 50, "worst_iterations": 680, "build_ms": 0.032},
+  {"horizon": 40, "unknowns": 41, "constraints": 121, "warm": true, "median_us": 56.0, "p99_us": 580.5, "worst_us": 1394.9, "median_iterations": 10, "worst_iterations": 250, "build_ms": 0.123},
+  {"horizon": 40, "unknowns": 41, "constraints": 121, "warm": false, "median_us": 334.1, "p99_us": 679.4, "worst_us": 1013.1, "median_iterations": 60, "worst_iterations": 190, "build_ms": 0.101},
+  {"horizon": 80, "unknowns": 81, "constraints": 241, "warm": true, "median_us": 450.2, "p99_us": 36566.2, "worst_us": 88788.3, "median_iterations": 20, "worst_iterations": 4000, "build_ms": 0.583},
+  {"horizon": 80, "unknowns": 81, "constraints": 241, "warm": false, "median_us": 7296.6, "p99_us": 88163.5, "worst_us": 89304.2, "median_iterations": 320, "worst_iterations": 4000, "build_ms": 0.511}
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "cart_pole": {"dt": 0.02, "force_limit": 10, "track": 0.6,
+  "largest_lean": {
+   "Regulator, force clipped": {"upright": 21, "on_track": 18.25},
+   "Predictive, 10 steps ahead": {"upright": 23, "on_track": 18.25},
+   "Predictive, 10 steps ahead, knows the track": {"upright": 20, "on_track": 18.5},
+   "Predictive, 20 steps ahead": {"upright": 26, "on_track": 18.25},
+   "Predictive, 20 steps ahead, knows the track": {"upright": 20, "on_track": 20},
+   "Predictive, 40 steps ahead": {"upright": 26, "on_track": 18.25},
+   "Predictive, 40 steps ahead, knows the track": {"upright": 20, "on_track": 20},
+   "Predictive, 80 steps ahead, knows the track, tolerance 1e-4": {"upright": 7.25, "on_track": 7.25},
+   "Predictive, 80 steps ahead, knows the track, tolerance 1e-6": {"upright": 20, "on_track": 19.75}
+  },
+  "largest_prediction_entry": {"40": 0.339, "80": 8.120},
+  "move": {"start": -0.58, "target": 0.4, "rows": [
+   {"position_weight": 10, "controller": "Regulator, force clipped", "leftmost": -0.7348, "off_track_cm": 13.48, "arrives": 1.92, "upright": true},
+   {"position_weight": 10, "controller": "Predictive, knows the track", "leftmost": -0.6000, "off_track_cm": 0.00, "arrives": 2.38, "upright": true},
+   {"position_weight": 100, "controller": "Regulator, force clipped", "leftmost": -0.9205, "off_track_cm": 32.05, "arrives": null, "upright": false},
+   {"position_weight": 100, "controller": "Predictive, knows the track", "leftmost": -0.6000, "off_track_cm": 0.00, "arrives": 2.52, "upright": true}
+  ]}
+ },
+ "wall": {"wall": 1.02, "regulator_peak": 1.1190, "predictive_peak": 1.0200, "regulator_settles": 3.3, "predictive_settles": 2.2},
+ "solver": {
+  "As built": {"median_iterations": 10, "p99_iterations": 120, "worst_iterations": 180, "solved": 300, "steps": 300, "leftmost": -0.6000},
+  "No row scaling": {"median_iterations": 10, "p99_iterations": 4000, "worst_iterations": 4000, "solved": 296, "steps": 300, "leftmost": -0.6016},
+  "Fixed weight": {"median_iterations": 10, "p99_iterations": 110, "worst_iterations": 180, "solved": 300, "steps": 300, "leftmost": -0.6000},
+  "Cold start every step": {"median_iterations": 60, "p99_iterations": 170, "worst_iterations": 190, "solved": 300, "steps": 300, "leftmost": -0.6000},
+  "Tolerance of a millionth": {"median_iterations": 20, "p99_iterations": 970, "worst_iterations": 1630, "solved": 300, "steps": 300, "leftmost": -0.6000}
+ }
+}

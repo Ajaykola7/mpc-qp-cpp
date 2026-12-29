@@ -1,0 +1,24 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        compiler: [g++, clang++]
+    steps:
+      - uses: actions/checkout@v7
+      - name: Unit tests
+        run: make test CXX=${{ matrix.compiler }}
+      - name: Unit tests under AddressSanitizer and UndefinedBehaviorSanitizer
+        run: make sanitize CXX=${{ matrix.compiler }}
+      - name: The experiments and the benchmark build and run
+        run: mkdir -p out && make build/study build/bench CXX=${{ matrix.compiler }} && ./build/study out && ./build/bench out
